@@ -1,0 +1,50 @@
+Cyber Quest Blind Accessibility Mod - Installation Guide
+
+Everything you need to run the mod is already included in this zip file (BepInEx 5.4.23.6 32-bit, UnityDoorstop 4.6.0, pre-configured settings, the accessibility plugin, and screen reader speech libraries).
+
+RECOMMENDED STEP BEFORE PLAYING (DISABLE STEAM OVERLAY)
+1. Open Steam and find Cyber Quest in your Library.
+2. Right-click Cyber Quest (or press the Applications key) and select Properties.
+3. Under General, turn OFF "Enable the Steam Overlay while in-game".
+This prevents Shift plus Tab from freezing or stealing focus during screen reader navigation.
+
+OPTION 1: AUTOMATIC INSTALLER (EASIEST)
+1. Extract this entire zip file into any folder (such as your Downloads folder).
+2. Open the extracted folder and run Install_Mod.bat.
+3. The installer will automatically search your Steam libraries across all drives for Cyber Quest.
+4. When it shows your Cyber Quest folder, type Y and press Enter to confirm.
+   (If it does not find your folder automatically, you can paste the folder path when prompted.)
+5. Wait for "Installation complete!" and press any key to close the window.
+6. Launch Cyber Quest from Steam.
+
+OPTION 2: MANUAL INSTALLATION (DRAG AND DROP)
+1. In Steam, open Cyber Quest, choose Manage, and select Browse local files.
+   The default location is usually:
+   C:\Program Files (x86)\Steam\steamapps\common\Cyber Quest
+2. Extract all files and folders from this zip directly into that Cyber Quest folder, right next to CyberQuest.exe.
+3. If Windows asks to replace existing files when updating, choose Yes to All.
+4. Launch Cyber Quest from Steam.
+
+WHAT TO EXPECT ON FIRST LAUNCH
+1. Wait about 3 to 5 seconds after the game starts.
+2. Your screen reader will announce: "Cyber Quest Accessibility Mod Loaded."
+3. Screen reader accessibility is enabled automatically.
+4. Press F9 at any time inside the game to open the interactive Hotkey Help menu.
+
+SCREEN READER SUPPORT
+- NVDA (including NVDA 2026.x): Works directly out of the box using your current NVDA voice and speed.
+- JAWS, System Access, Window-Eyes, and SuperNova: Supported automatically via the bundled Tolk bridge.
+- Windows SAPI: Used automatically as a fallback if no screen reader is running.
+
+HOW TO UPDATE TO A NEWER VERSION
+Run Install_Mod.bat from the newer release zip. Your existing mod preferences in BepInEx\config\com.cyberquest.blindaccessibility.cfg (such as your FPS cap, F7 mode, and F10 card readout mode) are preserved automatically.
+
+HOW TO UNINSTALL
+Run Uninstall_Mod.bat from your Cyber Quest folder (or from the extracted zip).
+Confirm with Y when prompted. This removes only the mod and BepInEx files and leaves your Cyber Quest game files and save data untouched.
+
+TROUBLESHOOTING
+- If Install_Mod.bat reports a permission error copying into Program Files, right-click Install_Mod.bat and choose "Run as administrator".
+- If you do not hear speech after launching, press F1 to test speech output or F4 to toggle the game's screen reader mode.
+- Make sure Cyber Quest is closed before installing, updating, or uninstalling the mod.
+- If you need help or want to report a bug, please share the file BepInEx\LogOutput.log from your Cyber Quest folder on GitHub or AudioGames.net.

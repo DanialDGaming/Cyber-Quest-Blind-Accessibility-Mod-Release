@@ -1,0 +1,68 @@
+Cyber Quest Blind Accessibility Mod - Full Hotkey Reference
+
+Tip: Press F9 at any time while playing Cyber Quest to open the interactive in-game Hotkey Help menu and browse these same 6 sections with your arrow keys.
+
+SECTION 1: ORIGINAL UNITY UAP PLUGIN HOTKEYS
+- Down Arrow and Up Arrow: Move forward and backward through items in the current section. Also adjust sliders and dropdown options when editing them.
+- Right Arrow and Left Arrow: Jump forward and backward between UI sections, or move in 2D grids.
+- Tab: Jump forward to the next UI section.
+- Shift plus Tab: Original UAP jump backward to the previous UI section. Disable Steam Overlay in Steam Properties to avoid freezing, or use Control plus Up Arrow.
+- Enter or Return: Select or activate the focused control, and confirm slider or dropdown edits.
+- Escape: Cancel, go back, or exit editing a slider or dropdown.
+- Left Shift plus Windows Key plus A: Original UAP toggle to turn accessibility on or off.
+- Any key during continuous reading: Stops continuous reading.
+
+SECTION 2: CYBER QUEST BUILT-IN KEYS
+- Backspace or Escape: Cancel current selection or go back.
+- R: Built-in game Read action on supported screens.
+- D and E: Built-in secondary and tertiary actions in overlays; customized in Battle and Map by our mod.
+- Left Bracket and Right Bracket: Switch tabs or panels.
+- F8 or Alt plus L: Cyber Quest built-in screen reader toggle.
+- Alt plus P and Alt plus O: Increase or decrease built-in SAPI speech rate. NVDA uses your own NVDA speed.
+
+SECTION 3: MOD NAVIGATION AND SHOP UPGRADES
+- Control plus Down Arrow and Control plus Up Arrow: Jump forward or backward between sections, safe replacement for Tab and Shift plus Tab.
+- Shop Item Pairing: Every Shop card and Special Offer is immediately followed by its own labeled Buy button with item name and price.
+- Shop Hotkeys: L focuses Leave, R focuses Refresh, Control plus C reads your Credits, and purchases announce remaining credits.
+- Target Selection Fix: When targeting weapons or upgrades, scroll freely back out of Select a Target onto your characters using arrows or Control plus Up or Down.
+- Discarded Card Fix: Discarded cards are immediately removed and announced so phantom cards cannot steal energy.
+- Multi-Kill Soft-Lock Fix: Prevents Flurry or simultaneous enemy kills from soft-locking the Victory screen.
+- Squad Select Fix: Every squad button speaks whether it is Unlocked, Completed, or Locked, plus its description, crew members, or unlock requirement.
+
+SECTION 4: BATTLE HOTKEYS
+- Keys 1, 2, and 3, or Numpad 1 to 3: Read Top, Middle, and Bottom crew status without moving focus, including while targeting enemies.
+- Control plus 1, 2, and 3: Jump focus directly onto Top, Middle, or Bottom crew member, including during targeting.
+- Keys 4, 5, and 6, or Numpad 4 to 6: Read Top, Middle, and Bottom enemy status without moving focus, including while targeting crew cards like Fortify.
+- Control plus 4, 5, and 6: Jump focus directly onto Top, Middle, or Bottom enemy, including during targeting.
+- Key 7, or Numpad 7: Read Energy, Energy color, and Hand, Deck, and Discard counts.
+- Control plus E, or G: Speak remaining Energy quickly without moving focus, even while targeting.
+- H: Jump focus directly to your Hand of cards.
+- E and D: Focus End Turn and Draw Card buttons by default, or press them immediately when toggled with F7.
+- F5: Read Battle Overview.
+- L: Focus Finish Selection at Battle Start, or Leave on the Victory screen.
+
+SECTION 5: MAP SCREEN HOTKEYS
+- PC Map runs horizontally from Start 0 on the left to Boss 7 on the right, with stacked positions 1, 2, and 3 per stage.
+- Right Arrow: Move forward one stage toward Boss 7.
+- Left Arrow: Move backward toward Start 0.
+- Down Arrow and Up Arrow: Move down and up through stacked positions 1, 2, and 3 inside the current stage.
+- Every node announces its title first, coordinates, status, and exact Connects to paths ahead.
+- Keys 1 through 6, or Numpad 1 to 6: Preview and jump to Stages 1 through 6.
+- Key 7, or Numpad 7: Jump to Boss 7.
+- Key 0, or Numpad 0: Jump to your current location.
+- Z: Cycle through currently available next map nodes.
+- C: Open and focus Crew menu.
+- Control plus C: Read Credits first, then Sector.
+- D: Open and focus Deck menu.
+- B: Open and focus Boss info.
+- O: Open and focus Options menu.
+
+SECTION 6: MOD UTILITY HOTKEYS
+- F1: Test mod speech output.
+- F2: Repeat the last spoken announcement.
+- F3: Silence speech immediately.
+- F4: Toggle game screen reader on or off with spoken confirmation.
+- F6: Cycle Frame Rate cap between 30, 60, 120 FPS, and Game Default.
+- F7: Toggle Battle E and D mode between Focus buttons and Activate immediately.
+- F9: Open or close the interactive in-game Hotkey Help menu.
+- F10: Toggle drawn card readout between Names only (default) and Full details.

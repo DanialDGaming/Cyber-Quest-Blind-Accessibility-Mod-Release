@@ -1,0 +1,36 @@
+Third-Party Software Notices and Licenses
+
+This release package for the Cyber Quest Blind Accessibility Mod bundles the following open-source third-party components to provide a plug-and-play installation experience. Each component remains subject to its respective license.
+
+1. BepInEx (v5.4.23.6, 32-bit x86)
+   - Project: https://github.com/BepInEx/BepInEx
+   - License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   - License Text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+   - Files Included: BepInEx\core\BepInEx.dll, BepInEx.Preloader.dll, BepInEx.Harmony.dll, and supporting Mono.Cecil / MonoMod libraries.
+
+2. UnityDoorstop (v4.6.0, 32-bit x86)
+   - Project: https://github.com/NeighTools/UnityDoorstop
+   - License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   - License Text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+   - Files Included: winhttp.dll, doorstop_config.ini, .doorstop_version
+
+3. HarmonyX
+   - Project: https://github.com/BepInEx/HarmonyX
+   - License: MIT License
+   - License Text: https://opensource.org/licenses/MIT
+   - Files Included: BepInEx\core\0Harmony.dll, 0Harmony20.dll, HarmonyXInterop.dll
+
+4. Tolk (Screen Reader Abstraction Library, 32-bit x86)
+   - Project: https://github.com/dkager/tolk
+   - License: GNU Lesser General Public License v3.0 (LGPL-3.0)
+   - License Text: https://www.gnu.org/licenses/lgpl-3.0.html
+   - Files Included: BepInEx\plugins\CyberQuestAccessibility\native\Tolk.dll, SAAPI32.dll, dolapi32.dll
+
+5. NVDA Controller Client (32-bit x86)
+   - Project: https://github.com/nvaccess/nvda
+   - License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   - License Text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+   - Files Included: BepInEx\plugins\CyberQuestAccessibility\native\nvdaControllerClient32.dll, nvdaControllerClient2026.dll
+
+Game Attribution:
+Cyber Quest is created and published by Super Punch Games (https://store.steampowered.com/app/3197540/Cyber_Quest/). This accessibility mod is an independent community project and is not officially affiliated with Super Punch Games.
